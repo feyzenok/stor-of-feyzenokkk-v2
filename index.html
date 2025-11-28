@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeyZ's ShoP — аромат для настроения и времени суток</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poiret+One&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div id="timeToggle" class="time-toggle">Утро</div>
+        <div class="container header-flex">
+            <div class="logo">FeyZ's ShoP</div>
+            <nav>
+                <ul class="header-nav">
+                    <li><a href="#home" class="header-nav__link">Главная</a></li>
+                    <li><a href="#catalog" class="header-nav__link">Каталог</a></li>
+                    <li><a href="#contacts" class="header-nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+ <section id="home" class="home" data-section="suggested-section">
+        <div>
+            <h1 class="home-title">FeyZ's ShoP</h1>
+            <p class="home-content">Подберите аромат под настроение и любое время суток под ваш вкус!</p>
+
+            <!-- Фильтр духов прямо на главной -->
+            <div class="controls">
+                <label>Время суток: 
+                    <select id="timeSelect">
+                        <option value="morning">Утро</option>
+                        <option value="day">День</option>
+                        <option value="evening">Вечер</option>
+                        <option value="night">Ночь</option>
+                    </select>
+                </label>
+                <label>Настроение: 
+                    <select id="moodSelect">
+                        <option value="romantic">Романтичное</option>
+                        <option value="mysterious">Загадочное</option>
+                        <option value="energetic">Энергичное</option>
+                    </select>
+                </label>
+            </div>
+
+            <!-- Карточки выбранных духов -->
+            <div class="product-grid" id="productGrid">
+                <!-- JS будет рендерить сюда подходящие ароматы -->
+            </div>
+        </div>
+    </section>
+
+   
+
+<section id="catalog" class="catalog">
+  <h2>Полный каталог духов</h2>
+  <div class="product-grid">
+   <div class="product-card">
+  <img src="./img/perfume1.jpg" alt="Aurora">
+  <h2>Aurora</h2>
+  <p class="notes">Ноты: цитрус, жасмин, мускус</p>
+  <p>Утро - Романтичное</p>
+  <div class="price">45$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume2.jpg" alt="Mystery Dawn">
+  <h2>Mystery Dawn</h2>
+  <p class="notes">Ноты: лаванда, пачули, сандал</p>
+  <p>Утро - Загадочное</p>
+  <div class="price">50$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume3.jpg" alt="Energy Boost">
+  <h2>Energy Boost</h2>
+  <p class="notes">Ноты: апельсин, мята, кедр</p>
+  <p>Утро - Энергичное</p>
+  <div class="price">40$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume4.jpg" alt="Sunshine">
+  <h2>Sunshine</h2>
+  <p class="notes">Ноты: лимон, жасмин, ваниль</p>
+  <p>День - Романтичное</p>
+  <div class="price">45$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume5.jpg" alt="Secret Whisper">
+  <h2>Secret Whisper</h2>
+  <p class="notes">Ноты: слива, роза, пачули</p>
+  <p>День - Загадочное</p>
+  <div class="price">50$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume6.jpg" alt="Power Hour">
+  <h2>Power Hour</h2>
+  <p class="notes">Ноты: грейпфрут, имбирь, мускус</p>
+  <p>День - Энергичное</p>
+  <div class="price">40$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume7.jpg" alt="Romance Night">
+  <h2>Romance Night</h2>
+  <p class="notes">Ноты: роза, ваниль, сандал</p>
+  <p>Вечер - Романтичное</p>
+  <div class="price">55$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume8.jpg" alt="Midnight Mystery">
+  <h2>Midnight Mystery</h2>
+  <p class="notes">Ноты: амбра, пачули, мускус</p>
+  <p>Вечер - Загадочное</p>
+  <div class="price">60$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume9.jpg" alt="Night Energy">
+  <h2>Night Energy</h2>
+  <p class="notes">Ноты: имбирь, лимон, кедр</p>
+  <p>Вечер - Энергичное</p>
+  <div class="price">50$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume10.jpg" alt="Moonlight">
+  <h2>Moonlight</h2>
+  <p class="notes">Ноты: ландыш, сандал, ваниль</p>
+  <p>Ночь - Романтичное</p>
+  <div class="price">60$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume11.jpg" alt="Dark Secret">
+  <h2>Dark Secret</h2>
+  <p class="notes">Ноты: амбра, черная смородина, мускус</p>
+  <p>Ночь - Загадочное</p>
+  <div class="price">65$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume12.jpg" alt="Night Spark">
+  <h2>Night Spark</h2>
+  <p class="notes">Ноты: лимон, кедр, пачули</p>
+  <p>Ночь - Энергичное</p>
+  <div class="price">55$</div>
+  <button class="buy-button">Купить</button>
+</div>
+<div class="product-card">
+  <img src="./img/perfume13.jpg" alt="Morning Bliss">
+  <h2>Morning Bliss</h2>
+  <p class="notes">Ноты: апельсин, жасмин, мускус</p>
+  <p>Утро - Романтичное</p>
+  <div class="price">48$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume14.jpg" alt="Mysterious Aura">
+  <h2>Mysterious Aura</h2>
+  <p class="notes">Ноты: лаванда, пачули, сандал</p>
+  <p>Утро - Загадочное</p>
+  <div class="price">52$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume15.jpg" alt="Energy Burst">
+  <h2>Energy Burst</h2>
+  <p class="notes">Ноты: мята, имбирь, кедр</p>
+  <p>Утро - Энергичное</p>
+  <div class="price">42$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume16.jpg" alt="Daylight Romance">
+  <h2>Daylight Romance</h2>
+  <p class="notes">Ноты: лимон, роза, ваниль</p>
+  <p>День - Романтичное</p>
+  <div class="price">47$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume17.jpg" alt="Day Secret">
+  <h2>Day Secret</h2>
+  <p class="notes">Ноты: слива, пачули, амбра</p>
+  <p>День - Загадочное</p>
+  <div class="price">51$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume18.jpg" alt="Day Energy">
+  <h2>Day Energy</h2>
+  <p class="notes">Ноты: грейпфрут, мята, кедр</p>
+  <p>День - Энергичное</p>
+  <div class="price">43$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume19.jpg" alt="Evening Romance">
+  <h2>Evening Romance</h2>
+  <p class="notes">Ноты: роза, сандал, ваниль</p>
+  <p>Вечер - Романтичное</p>
+  <div class="price">56$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume20.jpg" alt="Evening Secret">
+  <h2>Evening Secret</h2>
+  <p class="notes">Ноты: амбра, пачули, лаванда</p>
+  <p>Вечер - Загадочное</p>
+  <div class="price">61$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume21.jpg" alt="Evening Energy">
+  <h2>Evening Energy</h2>
+  <p class="notes">Ноты: лимон, имбирь, кедр</p>
+  <p>Вечер - Энергичное</p>
+  <div class="price">51$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume22.jpg" alt="Night Romance">
+  <h2>Night Romance</h2>
+  <p class="notes">Ноты: ландыш, ваниль, сандал</p>
+  <p>Ночь - Романтичное</p>
+  <div class="price">62$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume23.jpg" alt="Night Mystery">
+  <h2>Night Mystery</h2>
+  <p class="notes">Ноты: амбра, черная смородина, мускус</p>
+  <p>Ночь - Загадочное</p>
+  <div class="price">66$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/perfume24.jpg" alt="Night Energy+">
+  <h2>Night Energy+</h2>
+  <p class="notes">Ноты: имбирь, лимон, пачули</p>
+  <p>Ночь - Энергичное</p>
+  <div class="price">56$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+      </div> <!-- закрываем product-grid -->
+</section> <!-- закрываем catalog -->
+
+<section id="contacts" class="contacts">
+    <h2>Контакты</h2>
+    <div class="contacts-grid">
+      <div class="contact-card">
+        <h3>Email</h3>
+        <p>info@feyzshop.kz</p>
+      </div>
+      <div class="contact-card">
+        <h3>Телефон</h3>
+        <p>+7 777 123 45 67</p>
+      </div>
+      <div class="contact-card">
+        <h3>Адрес</h3>
+        <p>г. Алматы, ул. Примерная, 12</p>
+      </div>
+    </div>
+</section>
+
+<footer>
+  &copy; 2025 FeyZ's ShoP. Все права защищены.
+</footer>
+
+<!-- === МОДАЛКА ОПЛАТЫ === -->
+<div id="paymentModal" class="payment-modal">
+  <div class="payment-window">
+    <span class="close-pay">&times;</span>
+    <h2 class="pay-title">Оплата</h2>
+
+    <p class="pay-product" id="payProduct"></p>
+    <p class="pay-price" id="payPrice"></p>
+
+    <form class="pay-form">
+      <label>Email</label>
+      <input type="email" placeholder="example@gmail.com" required>
+
+      <label>Номер карты</label>
+      <input type="text" placeholder="0000 0000 0000 0000" maxlength="19" required>
+
+      <label>Срок (MM/YY)</label>
+      <input type="text" placeholder="12/28" maxlength="5" required>
+
+      <label>CVV</label>
+      <input type="password" placeholder="***" maxlength="3" required>
+
+      <button type="submit" class="pay-btn">Оплатить</button>
+    </form>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+
+
